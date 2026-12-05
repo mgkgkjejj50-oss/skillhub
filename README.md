@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SkillHub: Student Opportunity & Skill Matching Hub
 
 **Hackathon problem statement PS 05.** Match a student's skill profile or resume with internships, events and scholarships using embeddings, explain the match, and show deadlines.
@@ -38,3 +39,6 @@ Then open `front.html` in your browser. Check that the text under the button say
 - Member 1: Bibek Yadav (backend)
 - Member 2: Charan H G(ML and NLP)
 - Member 3: Devansh Meena (frontend and data)
+=======
+# skillhub
+>>>>>>> 5c6e550c0cf75e184391277a8e57c733fc8925c8
