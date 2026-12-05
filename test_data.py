@@ -10,4 +10,3 @@ with open("opportunities.csv", "r", encoding="utf-8") as file:
     opportunities = list(reader)
 
 print("\nTotal opportunities:", len(opportunities))
-

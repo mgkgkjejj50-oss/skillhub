@@ -13,3 +13,5 @@ print("\nTotal opportunities:", len(opportunities))
 # Display only opportunity titles
 print("\nOpportunity Titles:")
 print(opportunities["title"])
+
+ 
