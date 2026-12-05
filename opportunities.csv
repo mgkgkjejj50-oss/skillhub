@@ -1,0 +1,10 @@
+id,type,title,organization,description,required_skills,eligibility,location,deadline
+1,Internship,Python Developer Intern,Demo Tech Labs,Work on Python programming and backend development,Python;SQL;Git,BTech students,Bangalore,2027-01-15
+2,Internship,AI ML Intern,Demo AI Solutions,Work on machine learning and artificial intelligence projects,Python;Machine Learning;Data Science,BTech students,Remote,2027-01-20
+3,Internship,Web Developer Intern,Demo Web Studio,Develop websites using frontend technologies,HTML;CSS;JavaScript,BTech students,Remote,2027-02-05
+4,Scholarship,Technology Excellence Scholarship,Demo Foundation,Financial support for students pursuing technology degrees,Academic Performance;Programming,Undergraduate students,India,2027-01-30
+5,Scholarship,Women in Technology Scholarship,Demo Education Trust,Scholarship support for eligible women studying technology,Technology;Academic Performance,Eligible women undergraduate students,India,2027-02-15
+6,Scholarship,Merit Student Scholarship,Demo Student Foundation,Financial assistance for academically strong students,Academic Performance;Engineering,Undergraduate students,India,2027-03-01
+7,Event,AI and Machine Learning Workshop,Demo AI Community,Learn practical AI and machine learning concepts,Python;Machine Learning;AI,All students,Bangalore,2027-01-10
+8,Event,Python Programming Bootcamp,Demo Coding Club,Hands-on Python programming workshop,Python;Problem Solving;Programming,All students,Online,2027-01-25
+9,Event,Web Development Hackathon,Demo Developers Club,Build and present a web development project,HTML;CSS;JavaScript;Git,College students,Online,2027-02-10
